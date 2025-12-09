@@ -456,7 +456,7 @@ The demo covers:
 
 ---
 
-**Bonus Assignment 2 - MCP-Enabled GitHub Interface**
+**MCP-Enabled GitHub Interface**
 **December 2025**
 
 export UV_LINK_MODE=copy && uv pip install -r requirements.txt
